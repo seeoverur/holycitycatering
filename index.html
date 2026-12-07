@@ -1,1102 +1,720 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Holy City Catering | Charleston, SC Event Catering</title>
-  <meta name="description" content="Holy City Catering brings Lowcountry flavor to weddings, corporate events, private parties, and more across Charleston, SC. Fresh, seasonal menus crafted for every occasion." />
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Charleston Party Platters &amp; Large Takeout Orders | Sweet Palm Events</title>
+  <meta name="description" content="Breakfast trays, breakfast burritos, sandwich and wrap platters, salad trays, and boxed lunches from the Sweet Palm Cafe all-day breakfast kitchen on King Street. Charleston catering pickup for offices and parties. Call 843-327-0347." />
+  <link rel="canonical" href="https://sweetpalmevents.com/" />
+
+  <meta property="og:title" content="Charleston Party Platters &amp; Catering Pickup | Sweet Palm Events" />
+  <meta property="og:description" content="Breakfast trays, breakfast burritos, sandwich and wrap platters, boxed lunches, and large group food orders for carryout from the Sweet Palm Cafe all-day breakfast kitchen, 471 King Street, Charleston SC." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sweetpalmevents.com/" />
+  <meta property="og:image" content="https://sweetpalmevents.com/assets/sweetpalmevents1.JPEG" />
+  <link rel="icon" href="assets/logo.png" />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
   <style>
     :root {
-      --cream: #f7f3ec;
-      --bone:  #ede8df;
-      --sage:  #7a8c6e;
-      --sage-dark: #5c6b52;
-      --rust:  #b85c3a;
-      --rust-light: #cc7a5a;
-      --charcoal: #2a2a2a;
-      --mid: #5a5a5a;
-      --light-text: #8a8a8a;
-      --font-display: 'Cormorant Garamond', Georgia, serif;
-      --font-body: 'Jost', sans-serif;
+      --sage: #c3e9c7;
+      --sage-dark: #a8d4ac;
+      --cream: #faf8f4;
+      --forest: #2c4a2e;
+      --forest-light: #3d6140;
+      --warm-dark: #1a1a18;
+      --text-body: #2e2e2c;
+      --text-muted: #5c5c58;
+      --pink: #f7c5c0;
+      --pink-dark: #e8a8a2;
+      --card-bg: rgba(255,255,255,0.55);
+      --card-border: rgba(44,74,46,0.12);
+      --section-alt: #f0f5f0;
     }
+    * { box-sizing: border-box; }
+    body { background: var(--cream); color: var(--text-body); font-family: 'DM Sans', sans-serif; font-weight: 400; }
+    h1,h2,h3,h4 { font-family: 'Playfair Display', Georgia, serif; color: var(--forest); }
 
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    .top-bar { background: var(--forest); color: rgba(255,255,255,.88); font-size: .8rem; padding: .45rem 0; letter-spacing: .02em; }
+    .top-bar a { color: var(--sage); text-decoration: none; }
+    .top-bar a:hover { color: #fff; }
 
-    body {
-      font-family: var(--font-body);
-      background: var(--cream);
-      color: var(--charcoal);
-      font-weight: 300;
-      line-height: 1.7;
-    }
+    .nav-wrap { background: rgba(250,248,244,.96); backdrop-filter: blur(12px); border-bottom: 1px solid var(--card-border); box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+    .navbar-brand { font-family: 'Playfair Display', serif; font-size: 1.15rem; color: var(--forest) !important; font-weight: 600; }
+    .navbar-brand span { font-family: 'DM Sans', sans-serif; font-weight: 300; font-size: .9rem; color: var(--text-muted); }
+    .nav-link { color: var(--text-body) !important; font-size: .9rem; font-weight: 500; }
+    .nav-link:hover { color: var(--forest) !important; }
+    .btn-cta-nav { background: var(--forest); color: #fff !important; border-radius: 50px; padding: .4rem 1.1rem; font-size: .85rem; font-weight: 600; border: none; transition: background .2s; text-decoration: none; }
+    .btn-cta-nav:hover { background: var(--forest-light); }
+    .btn-call-nav { background: transparent; border: 1.5px solid var(--forest); color: var(--forest) !important; border-radius: 50px; padding: .38rem 1rem; font-size: .85rem; font-weight: 600; transition: all .2s; text-decoration: none; }
+    .btn-call-nav:hover { background: var(--forest); color: #fff !important; }
 
-    /* ── NAV ── */
-    .navbar {
-      background: var(--cream);
-      border-bottom: 1px solid rgba(0,0,0,.08);
-      padding: 1.2rem 0;
-    }
-    .navbar-brand {
-      font-family: var(--font-display);
-      font-size: 1.5rem;
-      font-weight: 600;
-      color: var(--charcoal) !important;
-      letter-spacing: .02em;
-    }
-    .navbar-brand span { color: var(--rust); }
-    .nav-link {
-      font-family: var(--font-body);
-      font-size: .78rem;
-      font-weight: 500;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      color: var(--mid) !important;
-      padding: .5rem 1rem !important;
-      transition: color .2s;
-    }
-    .nav-link:hover { color: var(--rust) !important; }
-    .btn-nav {
-      background: var(--rust);
-      color: #fff !important;
-      border-radius: 0;
-      padding: .5rem 1.4rem !important;
-      font-size: .75rem;
-      font-weight: 500;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      transition: background .2s;
-    }
-    .btn-nav:hover { background: var(--rust-light) !important; }
+    .hero { position: relative; min-height: 82vh; display: flex; align-items: center; overflow: hidden; background: var(--forest); }
+    .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .38; filter: saturate(1.3); }
+    .hero-overlay { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(44,74,46,.82) 0%, rgba(26,26,24,.6) 100%); }
+    .hero-content { position: relative; z-index: 2; padding: 7rem 0 5rem; }
+    .hero-badge { display: inline-block; background: rgba(195,233,199,.18); border: 1px solid rgba(195,233,199,.35); color: var(--sage); border-radius: 50px; padding: .35rem 1rem; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 1.2rem; }
+    .hero h1 { font-family: 'Playfair Display', serif; color: #fff; font-size: clamp(2rem,5vw,3.2rem); font-weight: 700; line-height: 1.18; margin-bottom: 1.2rem; }
+    .hero .lead { color: rgba(255,255,255,.82); font-size: 1.05rem; line-height: 1.7; max-width: 560px; }
+    .hero .lead strong { color: #fff; }
+    .hero-cta-row { margin-top: 1.8rem; display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
+    .btn-hero-primary { background: var(--pink); border: none; color: var(--warm-dark); font-weight: 700; border-radius: 50px; padding: .75rem 1.8rem; font-size: .95rem; transition: background .2s, transform .15s; text-decoration: none; display: inline-block; }
+    .btn-hero-primary:hover { background: var(--pink-dark); transform: translateY(-1px); color: var(--warm-dark); }
+    .btn-hero-secondary { background: transparent; border: 1.5px solid rgba(255,255,255,.45); color: #fff; font-weight: 500; border-radius: 50px; padding: .72rem 1.6rem; font-size: .95rem; transition: all .2s; text-decoration: none; display: inline-block; }
+    .btn-hero-secondary:hover { border-color: #fff; background: rgba(255,255,255,.1); color: #fff; }
+    .hero-contact-line { margin-top: 1.4rem; font-size: .85rem; color: rgba(255,255,255,.65); }
+    .hero-contact-line a { color: var(--sage); text-decoration: none; font-weight: 600; }
 
-    /* ── HERO ── */
-    .hero {
-      min-height: 92vh;
-      background:
-        linear-gradient(to bottom, rgba(247,243,236,.18) 0%, rgba(247,243,236,.72) 60%, var(--cream) 100%),
-        url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1800&q=80') center/cover no-repeat;
-      display: flex;
-      align-items: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .hero::before {
-      content: '';
-      position: absolute; inset: 0;
-      background: radial-gradient(ellipse at 30% 60%, rgba(122,140,110,.12) 0%, transparent 70%);
-    }
-    .hero-eyebrow {
-      font-size: .72rem;
-      font-weight: 500;
-      letter-spacing: .22em;
-      text-transform: uppercase;
-      color: var(--sage);
-      margin-bottom: 1.2rem;
-      display: flex;
-      align-items: center;
-      gap: .8rem;
-    }
-    .hero-eyebrow::before {
-      content: '';
-      display: block;
-      width: 36px;
-      height: 1px;
-      background: var(--sage);
-    }
-    .hero h1 {
-      font-family: var(--font-display);
-      font-size: clamp(3rem, 7vw, 6.5rem);
-      font-weight: 400;
-      line-height: 1.05;
-      color: var(--charcoal);
-      margin-bottom: 1.6rem;
-    }
-    .hero h1 em { color: var(--rust); font-style: italic; }
-    .hero p {
-      font-size: 1.05rem;
-      color: var(--mid);
-      max-width: 480px;
-      margin-bottom: 2.4rem;
-    }
-    .btn-primary-hcc {
-      display: inline-block;
-      background: var(--rust);
-      color: #fff;
-      font-family: var(--font-body);
-      font-size: .78rem;
-      font-weight: 500;
-      letter-spacing: .14em;
-      text-transform: uppercase;
-      text-decoration: none;
-      padding: 1rem 2.2rem;
-      border-radius: 0;
-      transition: background .25s, transform .2s;
-    }
-    .btn-primary-hcc:hover { background: var(--rust-light); color: #fff; transform: translateY(-2px); }
-    .btn-outline-hcc {
-      display: inline-block;
-      background: transparent;
-      color: var(--charcoal);
-      font-family: var(--font-body);
-      font-size: .78rem;
-      font-weight: 500;
-      letter-spacing: .14em;
-      text-transform: uppercase;
-      text-decoration: none;
-      padding: .98rem 2rem;
-      border: 1px solid rgba(0,0,0,.25);
-      border-radius: 0;
-      transition: border-color .2s, color .2s;
-    }
-    .btn-outline-hcc:hover { border-color: var(--rust); color: var(--rust); }
+    .booking-card { background: rgba(255,255,255,.97); border-radius: 1.2rem; padding: 2rem; box-shadow: 0 8px 40px rgba(0,0,0,.18); }
+    .booking-card h3 { font-size: 1.2rem; margin-bottom: .3rem; }
+    .booking-card .check-list { list-style: none; padding: 0; margin: 1rem 0 0; }
+    .booking-card .check-list li { display: flex; gap: .6rem; align-items: flex-start; font-size: .9rem; color: var(--text-body); padding: .4rem 0; border-bottom: 1px solid rgba(0,0,0,.05); }
+    .booking-card .check-list li:last-child { border-bottom: none; }
+    .check-icon { width: 20px; height: 20px; border-radius: 50%; background: var(--forest); color: #fff; display: flex; align-items: center; justify-content: center; font-size: .65rem; flex-shrink: 0; margin-top: 1px; }
+    .btn-book-card { background: var(--forest); color: #fff; border: none; border-radius: 50px; padding: .65rem 1.4rem; font-weight: 600; width: 100%; margin-top: .6rem; font-size: .9rem; transition: background .2s; text-decoration: none; display: block; text-align: center; }
+    .btn-book-card:hover { background: var(--forest-light); color: #fff; }
+    .btn-call-card { background: transparent; border: 1.5px solid var(--forest); color: var(--forest); border-radius: 50px; padding: .62rem 1.4rem; font-weight: 600; width: 100%; margin-top: .5rem; font-size: .9rem; transition: all .2s; text-decoration: none; display: block; text-align: center; }
+    .btn-call-card:hover { background: var(--forest); color: #fff; }
 
-    /* ── TRUST BAR ── */
-    .trust-bar {
-      background: var(--charcoal);
-      padding: 1.4rem 0;
-    }
-    .trust-bar p {
-      color: rgba(255,255,255,.55);
-      font-size: .72rem;
-      font-weight: 500;
-      letter-spacing: .18em;
-      text-transform: uppercase;
-      margin: 0;
-    }
-    .trust-bar .item {
-      color: #fff;
-      font-size: .72rem;
-      font-weight: 500;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      display: flex;
-      align-items: center;
-      gap: .5rem;
-    }
-    .trust-bar .item i { color: var(--sage); font-size: .9rem; }
+    .trust-bar { background: var(--forest); padding: 1.4rem 0; }
+    .trust-item { text-align: center; color: rgba(255,255,255,.82); font-size: .82rem; }
+    .trust-item strong { display: block; font-size: 1.2rem; color: var(--sage); font-family: 'Playfair Display', serif; }
 
-    /* ── SECTION LABELS ── */
-    .sec-eyebrow {
-      font-size: .68rem;
-      font-weight: 600;
-      letter-spacing: .22em;
-      text-transform: uppercase;
-      color: var(--sage);
-      margin-bottom: .8rem;
-    }
-    .sec-title {
-      font-family: var(--font-display);
-      font-size: clamp(2rem, 4vw, 3.2rem);
-      font-weight: 400;
-      line-height: 1.15;
-      color: var(--charcoal);
-    }
-    .sec-title em { font-style: italic; color: var(--rust); }
-    .divider-leaf {
-      display: flex;
-      align-items: center;
-      gap: .8rem;
-      margin: 1.4rem 0 1.8rem;
-    }
-    .divider-leaf span { width: 40px; height: 1px; background: var(--sage); opacity: .5; }
-    .divider-leaf i { color: var(--sage); font-size: 1rem; }
+    .section { padding: 5rem 0; }
+    .section-alt { background: var(--section-alt); }
+    .section-label { font-size: .75rem; text-transform: uppercase; letter-spacing: .12em; color: var(--forest-light); font-weight: 600; margin-bottom: .6rem; }
+    .section h2 { font-size: clamp(1.6rem,3.5vw,2.3rem); margin-bottom: 1rem; }
 
-    /* ── ABOUT ── */
-    .about-section { padding: 7rem 0; }
-    .about-img-wrap {
-      position: relative;
-    }
-    .about-img-wrap img {
-      width: 100%;
-      height: 480px;
-      object-fit: cover;
-    }
-    .about-img-accent {
-      position: absolute;
-      bottom: -1.5rem;
-      right: -1.5rem;
-      width: 160px;
-      height: 160px;
-      background: var(--sage);
-      opacity: .15;
-      z-index: 0;
-    }
-    .about-badge {
-      position: absolute;
-      top: 1.5rem;
-      left: -1.5rem;
-      background: var(--rust);
-      color: #fff;
-      font-family: var(--font-display);
-      font-size: 1rem;
-      font-weight: 600;
-      padding: 1.2rem 1.6rem;
-      text-align: center;
-      line-height: 1.2;
-      z-index: 2;
-    }
-    .about-badge strong { display: block; font-size: 2.2rem; font-weight: 400; }
-    .about-body p { font-size: .97rem; color: var(--mid); margin-bottom: 1rem; }
+    /* PLATTER / TRAY CARDS */
+    .platter-card { background: #fff; border: 1px solid var(--card-border); border-radius: 1.1rem; padding: 1.5rem; height: 100%; transition: box-shadow .2s, transform .2s; }
+    .platter-card:hover { box-shadow: 0 8px 30px rgba(44,74,46,.12); transform: translateY(-2px); }
+    .platter-card .p-icon { font-size: 2rem; margin-bottom: .75rem; display: block; }
+    .platter-card h4 { font-size: 1rem; margin-bottom: .4rem; }
+    .platter-card p { font-size: .86rem; color: var(--text-muted); line-height: 1.6; margin: 0 0 .8rem; }
+    .platter-tag { display: inline-block; background: var(--section-alt); border: 1px solid var(--card-border); color: var(--forest); border-radius: 50px; font-size: .75rem; font-weight: 600; padding: .18rem .7rem; margin: .15rem .1rem 0; }
 
-    /* ── SERVICES ── */
-    .services-section {
-      background: var(--charcoal);
-      padding: 7rem 0;
-      position: relative;
-      overflow: hidden;
-    }
-    .services-section::before {
-      content: 'CATERING';
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%,-50%);
-      font-family: var(--font-display);
-      font-size: 22vw;
-      color: rgba(255,255,255,.025);
-      white-space: nowrap;
-      pointer-events: none;
-    }
-    .services-section .sec-title { color: #fff; }
-    .services-section .sec-eyebrow { color: var(--sage); }
-    .service-card {
-      border: 1px solid rgba(255,255,255,.1);
-      padding: 2.2rem 1.8rem;
-      transition: border-color .25s, transform .25s;
-      cursor: default;
-      height: 100%;
-    }
-    .service-card:hover { border-color: var(--rust); transform: translateY(-4px); }
-    .service-card .icon {
-      width: 48px;
-      height: 48px;
-      background: rgba(184,92,58,.15);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 1.2rem;
-    }
-    .service-card .icon i { color: var(--rust-light); font-size: 1.2rem; }
-    .service-card h4 {
-      font-family: var(--font-display);
-      font-size: 1.35rem;
-      font-weight: 600;
-      color: #fff;
-      margin-bottom: .6rem;
-    }
-    .service-card p { font-size: .88rem; color: rgba(255,255,255,.5); line-height: 1.65; margin: 0; }
+    /* SERVICE CARDS */
+    .card-service { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 1rem; padding: 1.6rem; height: 100%; transition: box-shadow .2s, transform .2s; }
+    .card-service:hover { box-shadow: 0 8px 30px rgba(44,74,46,.12); transform: translateY(-2px); }
+    .card-service .icon { width: 44px; height: 44px; border-radius: .75rem; background: var(--forest); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; margin-bottom: 1rem; }
+    .card-service h4 { font-size: 1.05rem; margin-bottom: .5rem; }
+    .card-service p { font-size: .88rem; color: var(--text-muted); margin: 0; line-height: 1.6; }
 
-    /* ── MENU PREVIEW ── */
-    .menu-section { padding: 7rem 0; background: var(--bone); }
-    .menu-tab-nav {
-      display: flex;
-      gap: 0;
-      border-bottom: 1px solid rgba(0,0,0,.12);
-      margin-bottom: 2.4rem;
-      flex-wrap: wrap;
-    }
-    .menu-tab {
-      font-size: .72rem;
-      font-weight: 600;
-      letter-spacing: .14em;
-      text-transform: uppercase;
-      color: var(--light-text);
-      padding: .8rem 1.6rem;
-      cursor: pointer;
-      border-bottom: 2px solid transparent;
-      transition: color .2s, border-color .2s;
-      background: none;
-      border-left: none;
-      border-right: none;
-      border-top: none;
-    }
-    .menu-tab.active, .menu-tab:hover { color: var(--rust); border-bottom-color: var(--rust); }
-    .menu-item {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      padding: 1rem 0;
-      border-bottom: 1px dotted rgba(0,0,0,.15);
-    }
-    .menu-item:last-child { border-bottom: none; }
-    .menu-item-name {
-      font-family: var(--font-display);
-      font-size: 1.1rem;
-      font-weight: 600;
-      color: var(--charcoal);
-    }
-    .menu-item-desc { font-size: .82rem; color: var(--light-text); margin-top: .1rem; }
-    .menu-item-price {
-      font-family: var(--font-display);
-      font-size: 1rem;
-      color: var(--rust);
-      white-space: nowrap;
-      padding-left: 1rem;
-    }
+    /* KEYWORD GRID */
+    .kw-pill { display: inline-block; background: var(--forest); color: #fff; border-radius: 50px; padding: .3rem .9rem; font-size: .8rem; font-weight: 500; margin: .2rem; }
 
-    /* ── GALLERY ── */
-    .gallery-section { padding: 5rem 0; }
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      grid-template-rows: 260px 260px;
-      gap: 6px;
-    }
-    .gallery-grid .g1 { grid-column: 1 / 3; grid-row: 1; }
-    .gallery-grid .g2 { grid-column: 3; grid-row: 1; }
-    .gallery-grid .g3 { grid-column: 4; grid-row: 1; }
-    .gallery-grid .g4 { grid-column: 1; grid-row: 2; }
-    .gallery-grid .g5 { grid-column: 2; grid-row: 2; }
-    .gallery-grid .g6 { grid-column: 3 / 5; grid-row: 2; }
-    .gallery-grid > div {
-      overflow: hidden;
-      position: relative;
-    }
-    .gallery-grid > div img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform .5s ease;
-    }
-    .gallery-grid > div:hover img { transform: scale(1.04); }
+    /* COFFEE CART BAND */
+    .coffee-cart-band { background: var(--warm-dark); padding: 4.5rem 0; position: relative; overflow: hidden; }
+    .coffee-cart-band::before { content: '☕'; position: absolute; right: 5%; top: 50%; transform: translateY(-50%); font-size: 9rem; opacity: .04; pointer-events: none; }
+    .coffee-cart-band h2 { color: #fff; }
+    .coffee-cart-band p { color: rgba(255,255,255,.7); }
+    .cart-feature { display: flex; gap: .8rem; align-items: flex-start; margin-bottom: 1rem; }
+    .cart-feature-icon { width: 38px; height: 38px; border-radius: .6rem; background: rgba(195,233,199,.12); border: 1px solid rgba(195,233,199,.2); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: .95rem; }
+    .cart-feature-text strong { display: block; color: rgba(255,255,255,.9); font-size: .9rem; margin-bottom: .1rem; }
+    .cart-feature-text span { font-size: .83rem; color: rgba(255,255,255,.55); }
 
-    /* ── TESTIMONIALS ── */
-    .testimonials-section {
-      background: var(--sage);
-      padding: 6rem 0;
-    }
-    .testimonials-section .sec-title { color: #fff; }
-    .testimonials-section .sec-eyebrow { color: rgba(255,255,255,.6); }
-    .testimonials-section .divider-leaf span { background: rgba(255,255,255,.4); }
-    .testimonials-section .divider-leaf i { color: rgba(255,255,255,.6); }
-    .review-card {
-      background: rgba(255,255,255,.1);
-      border: 1px solid rgba(255,255,255,.15);
-      padding: 2rem;
-      height: 100%;
-    }
-    .review-card .stars { color: #f0d060; font-size: .85rem; margin-bottom: 1rem; letter-spacing: .05em; }
-    .review-card blockquote {
-      font-family: var(--font-display);
-      font-size: 1.1rem;
-      font-style: italic;
-      color: rgba(255,255,255,.9);
-      line-height: 1.55;
-      margin: 0 0 1.2rem;
-    }
-    .review-card cite {
-      font-size: .75rem;
-      font-weight: 500;
-      letter-spacing: .1em;
-      text-transform: uppercase;
-      color: rgba(255,255,255,.55);
-    }
+    .img-tile { border-radius: 1rem; overflow: hidden; height: 300px; border: 1px solid var(--card-border); }
+    .img-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s; }
+    .img-tile:hover img { transform: scale(1.03); }
+    .img-tile-tall { height: 420px; }
 
-    /* ── CTA BAND ── */
-    .cta-section {
-      background:
-        linear-gradient(to right, rgba(247,243,236,.96) 0%, rgba(247,243,236,.85) 50%, rgba(247,243,236,.6) 100%),
-        url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600&q=80') center/cover no-repeat;
-      padding: 7rem 0;
-      text-align: center;
-    }
-    .cta-section .sec-title { margin-bottom: 1rem; }
-    .cta-section p { color: var(--mid); margin-bottom: 2rem; font-size: .97rem; }
+    .cta-band { background: var(--forest); padding: 4rem 0; text-align: center; }
+    .cta-band h2 { color: #fff; }
+    .cta-band p { color: rgba(255,255,255,.75); max-width: 520px; margin: 0 auto 2rem; }
+    .btn-cta-band { background: var(--pink); color: var(--warm-dark); border: none; border-radius: 50px; padding: .8rem 2rem; font-weight: 700; font-size: 1rem; transition: background .2s; text-decoration: none; display: inline-block; }
+    .btn-cta-band:hover { background: var(--pink-dark); color: var(--warm-dark); }
+    .btn-cta-band-outline { background: transparent; border: 1.5px solid rgba(255,255,255,.45); color: #fff; border-radius: 50px; padding: .78rem 1.8rem; font-weight: 600; font-size: 1rem; transition: all .2s; text-decoration: none; display: inline-block; }
+    .btn-cta-band-outline:hover { border-color: #fff; background: rgba(255,255,255,.1); color: #fff; }
 
-    /* ── CONTACT ── */
-    .contact-section {
-      background: var(--charcoal);
-      padding: 6rem 0;
-    }
-    .contact-section .sec-title { color: #fff; }
-    .contact-section .sec-eyebrow { color: var(--sage); }
-    .contact-detail {
-      display: flex;
-      gap: 1rem;
-      align-items: flex-start;
-      margin-bottom: 1.6rem;
-    }
-    .contact-detail .icon {
-      color: var(--sage);
-      font-size: 1.1rem;
-      margin-top: .2rem;
-    }
-    .contact-detail p { color: rgba(255,255,255,.6); font-size: .9rem; margin: 0; }
-    .contact-detail strong { color: #fff; font-weight: 500; display: block; }
-    .form-control-hcc {
-      background: rgba(255,255,255,.06);
-      border: 1px solid rgba(255,255,255,.1);
-      border-radius: 0;
-      color: #fff;
-      font-family: var(--font-body);
-      font-size: .9rem;
-      padding: .85rem 1.1rem;
-      width: 100%;
-      margin-bottom: 0;
-      transition: border-color .2s, background .2s;
-      appearance: none;
-      -webkit-appearance: none;
-    }
-    .form-control-hcc::placeholder { color: rgba(255,255,255,.3); }
-    .form-control-hcc:focus { outline: none; border-color: var(--sage); background: rgba(255,255,255,.09); }
-    .form-control-hcc.is-invalid { border-color: var(--rust) !important; }
-    .form-select-hcc {
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='rgba(255,255,255,0.4)' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
-      background-repeat: no-repeat;
-      background-position: right 1rem center;
-      background-size: 10px;
-      padding-right: 2.5rem;
-      cursor: pointer;
-    }
-    .form-select-hcc option { background: #2a2a2a; color: #fff; }
-    .form-label-hcc {
-      display: block;
-      font-size: .7rem;
-      font-weight: 600;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      color: rgba(255,255,255,.45);
-      margin-bottom: .45rem;
-    }
-    .form-label-hcc .req { color: var(--rust-light); }
-    .field-error {
-      font-size: .75rem;
-      color: #f4a68a;
-      margin-top: .3rem;
-      min-height: 1rem;
-    }
+    .form-control, .form-select, textarea { background: #fff !important; border: 1px solid rgba(44,74,46,.2) !important; color: var(--text-body) !important; border-radius: .6rem !important; font-size: .9rem; }
+    .form-control:focus, .form-select:focus, textarea:focus { border-color: var(--forest) !important; box-shadow: 0 0 0 3px rgba(44,74,46,.1) !important; }
+    .form-label { color: var(--text-body); font-weight: 500; font-size: .88rem; }
+    .form-control::placeholder, textarea::placeholder { color: rgba(44,44,44,.4); }
+    .btn-form-submit { background: var(--forest); color: #fff; border: none; border-radius: 50px; padding: .8rem 1.5rem; font-weight: 700; font-size: 1rem; width: 100%; transition: background .2s; cursor: pointer; }
+    .btn-form-submit:hover { background: var(--forest-light); }
 
-    /* ── FOOTER ── */
-    footer {
-      background: #1c1c1c;
-      padding: 3rem 0 2rem;
-      border-top: 1px solid rgba(255,255,255,.06);
-    }
-    .footer-brand {
-      font-family: var(--font-display);
-      font-size: 1.4rem;
-      font-weight: 600;
-      color: #fff;
-    }
-    .footer-brand span { color: var(--rust); }
-    footer p, footer a {
-      font-size: .8rem;
-      color: rgba(255,255,255,.35);
-      text-decoration: none;
-      line-height: 1.9;
-    }
+    .contact-info-card { background: var(--forest); color: #fff; border-radius: 1.2rem; padding: 2rem; }
+    .contact-info-card h3 { color: #fff; }
+    .contact-info-card a { color: var(--sage); text-decoration: none; }
+    .contact-info-card a:hover { color: #fff; }
+    .info-row { display: flex; gap: .8rem; align-items: flex-start; padding: 1rem 0; border-bottom: 1px solid rgba(255,255,255,.1); }
+    .info-row:last-child { border-bottom: none; }
+    .info-icon { width: 36px; height: 36px; border-radius: .6rem; background: rgba(195,233,199,.15); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 1rem; }
+    .info-label { font-size: .75rem; color: rgba(255,255,255,.55); margin-bottom: .1rem; }
+    .info-value { font-size: .95rem; font-weight: 500; }
+
+    .step-number { width: 48px; height: 48px; border-radius: 50%; background: var(--forest); color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 700; margin: 0 auto .75rem; }
+
+    .not-catering-notice { background: rgba(195,233,199,.18); border: 1px solid rgba(44,74,46,.2); border-radius: .75rem; padding: 1rem 1.25rem; font-size: .87rem; color: var(--forest); line-height: 1.6; }
+
+    footer { background: var(--warm-dark); color: rgba(255,255,255,.65); padding: 3rem 0 1.5rem; font-size: .85rem; }
+    footer h5 { font-family: 'DM Sans', sans-serif; font-weight: 600; color: rgba(255,255,255,.9); font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; margin-bottom: .8rem; }
+    footer a { color: rgba(255,255,255,.6); text-decoration: none; transition: color .2s; }
     footer a:hover { color: var(--sage); }
-    .footer-heading {
-      font-size: .68rem;
-      font-weight: 600;
-      letter-spacing: .18em;
-      text-transform: uppercase;
-      color: rgba(255,255,255,.55);
-      margin-bottom: .8rem;
-    }
-    .footer-divider {
-      border-top: 1px solid rgba(255,255,255,.07);
-      margin: 2rem 0 1.4rem;
-    }
-    .footer-bottom {
-      font-size: .72rem;
-      color: rgba(255,255,255,.2);
-    }
-    .partner-link {
-      font-size: .72rem;
-      color: rgba(255,255,255,.25);
-      text-decoration: none;
-      border-bottom: 1px solid rgba(255,255,255,.1);
-      padding-bottom: 1px;
-      transition: color .2s;
-    }
-    .partner-link:hover { color: rgba(255,255,255,.5); }
+    .footer-brand { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: #fff; margin-bottom: .4rem; }
+    .footer-divider { border-color: rgba(255,255,255,.08); margin: 2rem 0 1rem; }
+    .city-tag { font-size: .78rem; color: rgba(255,255,255,.55); }
+    .city-tag::after { content: '•'; margin-left: .6rem; color: rgba(255,255,255,.2); }
+    .city-tag:last-child::after { content: ''; }
 
-    /* ── ANIMATIONS ── */
-    .fade-up {
-      opacity: 0;
-      transform: translateY(24px);
-      transition: opacity .65s ease, transform .65s ease;
-    }
-    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    /* FAQ */
+    .faq-item { border: 1px solid var(--card-border); border-radius: .8rem; margin-bottom: .75rem; overflow: hidden; }
+    .faq-q { background: #fff; padding: 1rem 1.25rem; font-weight: 600; font-size: .93rem; cursor: pointer; display: flex; justify-content: space-between; align-items: center; color: var(--forest); }
+    .faq-q:hover { background: var(--section-alt); }
+    .faq-a { background: #fff; padding: 0 1.25rem 1rem; font-size: .88rem; color: var(--text-muted); line-height: 1.7; display: none; }
+    .faq-item.open .faq-a { display: block; }
+    .faq-item.open .faq-arrow { transform: rotate(180deg); }
+    .faq-arrow { transition: transform .2s; font-size: .75rem; color: var(--text-muted); }
 
     @media (max-width: 768px) {
-      .gallery-grid {
-        grid-template-columns: 1fr 1fr;
-        grid-template-rows: repeat(4, 180px);
-      }
-      .gallery-grid .g1 { grid-column: 1 / 3; grid-row: 1; }
-      .gallery-grid .g2 { grid-column: 1; grid-row: 2; }
-      .gallery-grid .g3 { grid-column: 2; grid-row: 2; }
-      .gallery-grid .g4 { grid-column: 1; grid-row: 3; }
-      .gallery-grid .g5 { grid-column: 2; grid-row: 3; }
-      .gallery-grid .g6 { grid-column: 1 / 3; grid-row: 4; }
-      .about-badge { left: 0; }
-      .about-img-accent { display: none; }
+      .hero-content { padding: 5rem 0 3rem; }
+      .hero h1 { font-size: 1.85rem; }
+      .section { padding: 3.5rem 0; }
+      .top-bar .d-flex { flex-direction: column; gap: .2rem; text-align: center; }
     }
   </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["LocalBusiness", "FoodEstablishment"],
+    "name": "Sweet Palm Events",
+    "description": "Charleston breakfast trays, breakfast burritos, sandwich and wrap platters, salad trays, boxed lunches, and large carryout orders for offices, corporate events, and parties, made in the Sweet Palm Cafe all-day breakfast kitchen. Mobile espresso cart available as an add-on. 471 King Street, Charleston SC.",
+    "parentOrganization": {
+      "@type": "FoodEstablishment",
+      "name": "Sweet Palm Cafe",
+      "url": "https://sweetpalmcafe.com/"
+    },
+    "url": "https://sweetpalmevents.com/",
+    "telephone": "+1-843-327-0347",
+    "email": "info@sweetpalmcoffee.com",
+    "servesCuisine": ["Breakfast", "American", "Sandwiches", "Salads"],
+    "hasMenu": "https://cash.app/order/$sweetpalmcoffeellc/pickup",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "471 King Street",
+      "addressLocality": "Charleston",
+      "addressRegion": "SC",
+      "postalCode": "29403",
+      "addressCountry": "US"
+    },
+    "areaServed": ["Charleston, SC","Mount Pleasant, SC","West Ashley, SC","James Island, SC","Daniel Island, SC","Summerville, SC"],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Party Platters & Group Carryout",
+      "itemListElement": [
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Charleston Party Platters"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Breakfast Trays Charleston"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Sandwich Platters Charleston"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Salad Trays Charleston"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Boxed Lunches Charleston"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Office Lunch Catering Charleston"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Corporate Lunch Catering Charleston"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Large Takeout Orders Charleston"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile Espresso Cart Rental Charleston"}}
+      ]
+    }
+  }
+  </script>
 </head>
 <body>
 
-  <!-- NAV -->
-  <nav class="navbar navbar-expand-lg sticky-top">
+  <!-- TOP BAR -->
+  <div class="top-bar">
     <div class="container">
-      <a class="navbar-brand" href="#">Holy City <span>Catering</span></a>
-      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
-        <i class="bi bi-list fs-2"></i>
-      </button>
-      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
-        <ul class="navbar-nav align-items-center gap-1 me-3">
-          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
-          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
-          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-        </ul>
-        <a href="#contact" class="btn-nav">Get a Quote</a>
-      </div>
-    </div>
-  </nav>
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="container position-relative">
-      <div class="row">
-        <div class="col-lg-8">
-          <p class="hero-eyebrow">Charleston, SC &mdash; Lowcountry Fine Catering</p>
-          <h1>
-            Flavor Rooted<br>in the <em>Holy City</em>
-          </h1>
-          <p>
-            From intimate dinner parties to landmark weddings, we bring
-            seasonal Lowcountry cooking — crafted with local ingredients and
-            genuine Southern hospitality — to every table we set.
-          </p>
-          <div class="d-flex flex-wrap gap-3">
-            <a href="#contact" class="btn-primary-hcc">Request a Quote</a>
-            <a href="#menu" class="btn-outline-hcc">View Our Menus</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TRUST BAR -->
-  <div class="trust-bar">
-    <div class="container">
-      <div class="row justify-content-center text-center g-4">
-        <div class="col-6 col-md-3">
-          <div class="item justify-content-center"><i class="bi bi-award"></i> Licensed &amp; Insured</div>
-        </div>
-        <div class="col-6 col-md-3">
-          <div class="item justify-content-center"><i class="bi bi-people"></i> 10–500+ Guests</div>
-        </div>
-        <div class="col-6 col-md-3">
-          <div class="item justify-content-center"><i class="bi bi-geo-alt"></i> Tri-County Area</div>
-        </div>
-        <div class="col-6 col-md-3">
-          <div class="item justify-content-center"><i class="bi bi-star"></i> 5-Star Rated</div>
+      <div class="d-flex justify-content-between align-items-center flex-wrap gap-1">
+        <div>📍 471 King Street, Charleston, SC 29403 &nbsp;|&nbsp; Breakfast Trays · Party Platters · Catering Pickup</div>
+        <div class="d-flex gap-3">
+          <a href="tel:+18433270347">📞 843-327-0347</a>
+          <a href="mailto:info@sweetpalmcoffee.com">✉ info@sweetpalmcoffee.com</a>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- ABOUT -->
-  <section class="about-section" id="about">
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg nav-wrap sticky-top">
     <div class="container">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-6">
-          <div class="about-img-wrap">
-            <div class="about-img-accent"></div>
-            <div class="about-badge"><strong>15+</strong> Years Serving<br>Charleston</div>
-            <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=800&q=80" alt="Holy City Catering - Beautifully plated Lowcountry dish" />
-          </div>
-          <div class="row g-2 mt-2">
-            <div class="col-6">
-              <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=400&q=80" alt="Artisan charcuterie spread" style="width:100%;height:160px;object-fit:cover;" />
-            </div>
-            <div class="col-6">
-              <img src="https://images.unsplash.com/photo-1504718855392-c0f33b372e72?w=400&q=80" alt="Southern brunch table" style="width:100%;height:160px;object-fit:cover;" />
-            </div>
-          </div>
-        </div>
-        <div class="col-lg-6 fade-up">
-          <p class="sec-eyebrow">Our Story</p>
-          <h2 class="sec-title">Born from the <em>Lowcountry</em></h2>
-          <div class="divider-leaf">
-            <span></span>
-            <i class="bi bi-flower2"></i>
-            <span></span>
-          </div>
-          <div class="about-body">
-            <p>
-              Holy City Catering was founded right here in Charleston with a simple belief:
-              great food tastes better when it's connected to place. We partner with Lowcountry
-              farmers, fishermen, and makers to build menus that tell the story of the South Carolina
-              coast — from she-crab bisque to wood-smoked whole hog.
-            </p>
-            <p>
-              Whether you're planning a tented wedding reception on the marsh, a corporate
-              luncheon in the historic district, or a backyard birthday feast for 30, our team
-              handles every detail — from custom menu design to linen selection — so you can
-              enjoy the moment you've been planning.
-            </p>
-            <p>
-              We are fully licensed, insured, and ServSafe certified. Our kitchen is located
-              in Charleston and we serve Berkeley, Charleston, and Dorchester counties.
-            </p>
-          </div>
-          <a href="#contact" class="btn-primary-hcc mt-3 d-inline-block">Start Planning</a>
+      <a class="navbar-brand" href="#">Sweet Palm Events <span>&nbsp;• Platters &amp; Catering Pickup</span></a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon" style="transform:scale(.75);"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 me-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#platters">Platters &amp; Trays</a></li>
+          <li class="nav-item"><a class="nav-link" href="#how-it-works">How It Works</a></li>
+          <li class="nav-item"><a class="nav-link" href="#coffee-cart">Coffee Cart</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Order Now</a></li>
+        </ul>
+        <div class="d-flex flex-wrap gap-2 mt-2 mt-lg-0">
+          <a class="btn-call-nav" href="tel:+18433270347">Call 843-327-0347</a>
+          <a class="btn-cta-nav" href="https://cash.app/order/$sweetpalmcoffeellc/pickup" target="_blank" rel="noopener">Order Online</a>
         </div>
       </div>
     </div>
-  </section>
+  </nav>
 
-  <!-- SERVICES -->
-  <section class="services-section" id="services">
-    <div class="container">
-      <div class="row mb-5">
-        <div class="col-lg-6">
-          <p class="sec-eyebrow">What We Do</p>
-          <h2 class="sec-title">Every Occasion,<br><em>Perfectly Fed</em></h2>
-          <div class="divider-leaf">
-            <span style="background:rgba(255,255,255,.3)"></span>
-            <i class="bi bi-flower2" style="color:rgba(255,255,255,.3)"></i>
-            <span style="background:rgba(255,255,255,.3)"></span>
+  <!-- HERO -->
+  <header class="hero">
+    <img src="assets/sweetpalmevents1.JPEG" alt="Charleston party platters and large carryout orders from the Sweet Palm Cafe kitchen on King Street" class="hero-bg" />
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-7">
+          <div class="hero-badge">471 King Street · Charleston, SC</div>
+          <h1>Charleston Party Platters, Food Trays &amp; Large Carryout Orders</h1>
+          <p class="lead">
+            Need <strong>party platters in Charleston</strong> without the full-service catering bill? Sweet Palm Events handles <strong>large takeout orders</strong> from the <a href="https://sweetpalmcafe.com/" target="_blank" rel="noopener" style="color:var(--sage);">Sweet Palm Cafe</a> all-day breakfast kitchen — breakfast sandwiches and burritos by the tray, sandwich and wrap platters, salad trays, and boxed lunches for groups. <strong>Order online or call ahead</strong>, pick up at 471 King Street, and feed your crew. Need drinks too? Add bulk coffee or book the <strong>mobile espresso cart</strong>.
+          </p>
+          <div class="hero-cta-row">
+            <a href="https://cash.app/order/$sweetpalmcoffeellc/pickup" target="_blank" rel="noopener" class="btn-hero-primary">🛒 Order Online Now</a>
+            <a href="tel:+18433270347" class="btn-hero-secondary">📞 Call for Large Orders</a>
+          </div>
+          <div class="hero-contact-line">
+            Call ahead for group orders: <a href="tel:+18433270347">843-327-0347</a> &nbsp;•&nbsp; <a href="mailto:info@sweetpalmcoffee.com">info@sweetpalmcoffee.com</a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="booking-card">
+            <h3>What We Offer for Groups</h3>
+            <p style="color:var(--text-muted);font-size:.88rem;margin-bottom:.5rem;">Ready-to-serve food for your office, party, or event — carryout only.</p>
+            <ul class="check-list">
+              <li><span class="check-icon">✓</span> Breakfast trays, breakfast sandwiches &amp; burritos</li>
+              <li><span class="check-icon">✓</span> Party platters, sandwich trays &amp; wraps</li>
+              <li><span class="check-icon">✓</span> Salad trays &amp; food trays</li>
+              <li><span class="check-icon">✓</span> Boxed lunches &amp; group lunch orders</li>
+              <li><span class="check-icon">✓</span> Office &amp; corporate lunch catering</li>
+              <li><span class="check-icon">✓</span> Drink add-ons &amp; mobile espresso cart</li>
+            </ul>
+            <div style="margin-top:1.4rem;">
+              <a href="https://cash.app/order/$sweetpalmcoffeellc/pickup" target="_blank" rel="noopener" class="btn-book-card">🛒 View Menu &amp; Order Online</a>
+              <a href="tel:+18433270347" class="btn-call-card">📞 Call for Bulk Orders &amp; Cart</a>
+            </div>
+            <p style="font-size:.76rem;color:var(--text-muted);text-align:center;margin-top:.8rem;margin-bottom:0;">Call ahead for groups of 10+ so we can have everything ready on time.</p>
           </div>
         </div>
       </div>
+    </div>
+  </header>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar">
+    <div class="container">
+      <div class="row g-3 text-center">
+        <div class="col-6 col-md-3"><div class="trust-item"><strong>Platters</strong>Breakfast, Sandwich &amp; Salad Trays</div></div>
+        <div class="col-6 col-md-3"><div class="trust-item"><strong>Pickup</strong>471 King Street</div></div>
+        <div class="col-6 col-md-3"><div class="trust-item"><strong>Groups</strong>Office &amp; Corporate Orders</div></div>
+        <div class="col-6 col-md-3"><div class="trust-item"><strong>Breakfast</strong>All-Day Breakfast Kitchen</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PLATTERS & TRAYS -->
+  <section id="platters" class="section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <div class="section-label">Party Platters &amp; Food Trays</div>
+        <h2>Ready-to-Serve Catering Pickup in Charleston</h2>
+        <p style="color:var(--text-muted);max-width:580px;margin:.8rem auto 0;font-size:.95rem;">
+          From <strong>breakfast spreads</strong> and <strong>sandwich and wrap platters</strong> to <strong>salad trays</strong> and <strong>boxed lunches</strong> — the Sweet Palm Cafe food menu is available for large carryout. Order online or call ahead for group quantities. Pickup at 471 King Street.
+        </p>
+      </div>
+
       <div class="row g-4">
         <div class="col-md-6 col-lg-4">
-          <div class="service-card">
-            <div class="icon"><i class="bi bi-heart"></i></div>
-            <h4>Weddings &amp; Receptions</h4>
-            <p>Customized menus for rehearsal dinners, cocktail hours, plated receptions, and late-night bites. We coordinate with your venue and planner seamlessly.</p>
+          <div class="platter-card">
+            <span class="p-icon">🍳</span>
+            <h4>Breakfast &amp; Morning Trays</h4>
+            <p>Breakfast sandwiches, burritos, and morning favorites from the Sweet Palm Cafe all-day breakfast menu, in bulk for early meetings, kickoffs, and client breakfasts. One of our most popular <strong>group food orders in Charleston</strong>.</p>
+            <span class="platter-tag">Morning Meetings</span>
+            <span class="platter-tag">Client Breakfast</span>
+            <span class="platter-tag">Kickoffs</span>
           </div>
         </div>
         <div class="col-md-6 col-lg-4">
-          <div class="service-card">
-            <div class="icon"><i class="bi bi-building"></i></div>
-            <h4>Corporate Events</h4>
-            <p>Business luncheons, client appreciation dinners, conference catering, and company holiday parties — all delivered on time and on brand.</p>
+          <div class="platter-card">
+            <span class="p-icon">🥪</span>
+            <h4>Sandwich Platters</h4>
+            <p>Charleston sandwich platters and wraps — including the chicken caesar wrap — built from the full Sweet Palm Cafe menu. Order by the dozen for meetings, office lunches, and parties. A go-to for <strong>corporate lunch catering in Charleston</strong> without the event staffing.</p>
+            <span class="platter-tag">Office Lunch</span>
+            <span class="platter-tag">Meetings</span>
+            <span class="platter-tag">Parties</span>
           </div>
         </div>
         <div class="col-md-6 col-lg-4">
-          <div class="service-card">
-            <div class="icon"><i class="bi bi-stars"></i></div>
-            <h4>Private Parties</h4>
-            <p>Birthday celebrations, anniversary dinners, holiday gatherings, baby showers, and everything in between. Intimate or grand — we scale with your vision.</p>
+          <div class="platter-card">
+            <span class="p-icon">🥗</span>
+            <h4>Salad Trays</h4>
+            <p>Fresh salad trays for groups — great alongside sandwich platters or as a standalone option for health-conscious offices and events. A lighter option for <strong>catering to go in Charleston</strong>.</p>
+            <span class="platter-tag">Healthy Options</span>
+            <span class="platter-tag">Corporate</span>
+            <span class="platter-tag">Events</span>
           </div>
         </div>
         <div class="col-md-6 col-lg-4">
-          <div class="service-card">
-            <div class="icon"><i class="bi bi-fire"></i></div>
-            <h4>Lowcountry Boils</h4>
-            <p>The quintessential Lowcountry experience — shrimp, sausage, corn, and potatoes piled high on newspaper. Perfect for beach parties and backyard events.</p>
+          <div class="platter-card">
+            <span class="p-icon">📦</span>
+            <h4>Boxed Lunches</h4>
+            <p>Individual boxed lunches for offices, training days, workshops, and corporate events. Great when everyone needs their own — easier than a platter for larger, spread-out groups.</p>
+            <span class="platter-tag">Training Days</span>
+            <span class="platter-tag">Workshops</span>
+            <span class="platter-tag">Corporate</span>
           </div>
         </div>
         <div class="col-md-6 col-lg-4">
-          <div class="service-card">
-            <div class="icon"><i class="bi bi-cup-hot"></i></div>
-            <h4>Brunch &amp; Breakfast</h4>
-            <p>Southern brunch spreads featuring biscuits, shrimp and grits, seasonal fruit displays, and mimosa stations. Weekend events done right.</p>
+          <div class="platter-card">
+            <span class="p-icon">🎉</span>
+            <h4>Party Food Pickup</h4>
+            <p>Birthdays, bridal showers, baby showers, graduation parties — <strong>party food pickup in Charleston</strong> from a real King Street café kitchen. No catering minimums, no contract required.</p>
+            <span class="platter-tag">Birthdays</span>
+            <span class="platter-tag">Showers</span>
+            <span class="platter-tag">Graduations</span>
           </div>
         </div>
         <div class="col-md-6 col-lg-4">
-          <div class="service-card">
-            <div class="icon"><i class="bi bi-truck"></i></div>
-            <h4>Drop-Off Catering</h4>
-            <p>Ready-to-serve platters, family-style entrees, and buffet setups delivered to your location — ideal for smaller gatherings and office meals.</p>
+          <div class="platter-card">
+            <span class="p-icon">☕</span>
+            <h4>Drink Add-Ons</h4>
+            <p>Round out your breakfast tray or lunch platter with bulk coffee, iced lattes, or cold brew for the group, or book the mobile espresso cart for on-site service at your event.</p>
+            <span class="platter-tag">Bulk Coffee</span>
+            <span class="platter-tag">Cold Brew</span>
+            <span class="platter-tag">Espresso Cart</span>
           </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5">
+        <div class="not-catering-notice d-inline-block text-start" style="max-width:620px;">
+          <strong>What we are vs. what we're not:</strong> We're the group-order side of a King Street café, offering <strong>large carryout orders and party platters in Charleston</strong> — not a full-service catering company. We don't do staffed events, venue setup, or on-site service (unless you book the coffee cart). If you want someone to run a kitchen at your venue, that's a different business. If you want quality food from a local spot you pick up and take, that's us.
+        </div>
+        <div class="mt-4">
+          <a href="https://cash.app/order/$sweetpalmcoffeellc/pickup" target="_blank" rel="noopener" class="btn" style="background:var(--forest);color:#fff;border-radius:50px;padding:.75rem 2rem;font-weight:700;font-size:1rem;text-decoration:none;">See the Full Menu &amp; Order Online →</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- MENU PREVIEW -->
-  <section class="menu-section" id="menu">
+  <!-- WHO THIS IS FOR -->
+  <section class="section section-alt">
     <div class="container">
-      <div class="row mb-5">
-        <div class="col-lg-6 fade-up">
-          <p class="sec-eyebrow">Sample Menus</p>
-          <h2 class="sec-title">Seasonal, Local,<br><em>Unforgettable</em></h2>
-          <div class="divider-leaf">
-            <span></span>
-            <i class="bi bi-flower2"></i>
-            <span></span>
+      <div class="row gy-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="section-label">Who Orders From Us</div>
+          <h2>Office Lunch Catering, Party Platters &amp; Corporate Food in Charleston</h2>
+          <p style="color:var(--text-muted);line-height:1.8;margin-bottom:1.5rem;">
+            Whether you need a <strong>large lunch order for a Charleston office</strong>, <strong>food trays for a family celebration</strong>, or a <strong>ready-to-serve spread for a corporate event</strong> — we're the move when you want local quality without a full catering contract.
+          </p>
+          <div class="mb-3">
+            <div class="fw-semibold mb-2" style="color:var(--forest);">Popular use cases:</div>
+            <div>
+              <span class="kw-pill">Office Lunch Catering</span>
+              <span class="kw-pill">Corporate Team Meetings</span>
+              <span class="kw-pill">Client Breakfast</span>
+              <span class="kw-pill">Birthday Parties</span>
+              <span class="kw-pill">Bridal Showers</span>
+              <span class="kw-pill">Baby Showers</span>
+              <span class="kw-pill">Graduation Parties</span>
+              <span class="kw-pill">Holiday Office Parties</span>
+              <span class="kw-pill">Nonprofit Events</span>
+              <span class="kw-pill">Pop-Up Events</span>
+              <span class="kw-pill">Workshops &amp; Training</span>
+              <span class="kw-pill">Family Meal Catering</span>
+            </div>
           </div>
-          <p style="color:var(--mid);font-size:.9rem;">All menus are customized to your event. Below is a sampling of our most popular offerings — contact us to build your perfect menu.</p>
+          <div class="mt-4 p-3 rounded-3" style="background:#fff;border:1px solid var(--card-border);">
+            <div class="fw-semibold mb-1" style="color:var(--forest);">How to order for a group</div>
+            <p style="color:var(--text-muted);font-size:.88rem;margin:0;line-height:1.6;">
+              For groups of 10 or more, call us at least a day ahead at <a href="tel:+18433270347" style="color:var(--forest);font-weight:600;">843-327-0347</a> so we can prep and have everything ready at your pickup time. Smaller orders can go through the online ordering link anytime.
+            </p>
+          </div>
+          <a href="tel:+18433270347" class="btn mt-3" style="background:var(--forest);color:#fff;border-radius:50px;padding:.65rem 1.6rem;font-weight:600;text-decoration:none;display:inline-block;">Call Ahead: 843-327-0347</a>
         </div>
-      </div>
-      <div class="menu-tab-nav mb-0">
-        <button type="button" class="menu-tab active" onclick="showTab('apps', this)">Appetizers</button>
-        <button type="button" class="menu-tab" onclick="showTab('entrees', this)">Entrées</button>
-        <button type="button" class="menu-tab" onclick="showTab('sides', this)">Sides &amp; Salads</button>
-        <button type="button" class="menu-tab" onclick="showTab('desserts', this)">Desserts</button>
-      </div>
-      <div class="row g-4 mt-1">
-        <div class="col-lg-6" id="tab-apps">
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">She-Crab Bisque Shooters</div>
-              <div class="menu-item-desc">Blue crab, sherry cream, chive oil — passed hors d'oeuvre</div>
-            </div>
-            <div class="menu-item-price">MP</div>
-          </div>
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">Pimento Cheese Deviled Eggs</div>
-              <div class="menu-item-desc">Duke's mayo, smoked paprika, crispy prosciutto</div>
-            </div>
-            <div class="menu-item-price">$4/ea</div>
-          </div>
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">Lowcountry Shrimp Cocktail</div>
-              <div class="menu-item-desc">Local white shrimp, house cocktail &amp; comeback sauces</div>
-            </div>
-            <div class="menu-item-price">$6/ea</div>
-          </div>
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">Smoked Salmon Crostini</div>
-              <div class="menu-item-desc">Cream cheese, capers, red onion on grilled sourdough</div>
-            </div>
-            <div class="menu-item-price">$3.50/ea</div>
-          </div>
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">Fig &amp; Brie Flatbread</div>
-              <div class="menu-item-desc">Local honey, fresh fig jam, toasted walnuts, arugula</div>
-            </div>
-            <div class="menu-item-price">$28/tray</div>
-          </div>
-        </div>
-        <div class="col-lg-6" id="tab-entrees" style="display:none">
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">Wood-Smoked Whole Hog BBQ</div>
-              <div class="menu-item-desc">12-hour smoke, three house sauces, cornbread, slaw</div>
-            </div>
-            <div class="menu-item-price">MP</div>
-          </div>
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">Herb-Crusted Beef Tenderloin</div>
-              <div class="menu-item-desc">Rosemary au jus, horseradish cream, carved tableside</div>
-            </div>
-            <div class="menu-item-price">$42/pp</div>
-          </div>
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">Pan-Seared Grouper</div>
-              <div class="menu-item-desc">Lemon beurre blanc, local corn succotash, fried capers</div>
-            </div>
-            <div class="menu-item-price">$38/pp</div>
-          </div>
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">Lowcountry Shrimp &amp; Grits</div>
-              <div class="menu-item-desc">Adluh stone-ground grits, tasso gravy, andouille, scallions</div>
-            </div>
-            <div class="menu-item-price">$22/pp</div>
-          </div>
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">Chicken &amp; Waffles Station</div>
-              <div class="menu-item-desc">Buttermilk fried chicken, house-made waffles, hot honey</div>
-            </div>
-            <div class="menu-item-price">$18/pp</div>
-          </div>
-        </div>
-        <div class="col-lg-6" id="tab-sides" style="display:none">
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">Hoppin' John</div>
-              <div class="menu-item-desc">Black-eyed peas, Carolina Gold rice, smoked ham hock</div>
-            </div>
-            <div class="menu-item-price">$8/pp</div>
-          </div>
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">Collard Greens</div>
-              <div class="menu-item-desc">Slow-braised with smoked turkey, apple cider vinegar</div>
-            </div>
-            <div class="menu-item-price">$7/pp</div>
-          </div>
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">Watermelon &amp; Feta Salad</div>
-              <div class="menu-item-desc">Mint, red onion, balsamic glaze, local micro greens</div>
-            </div>
-            <div class="menu-item-price">$9/pp</div>
-          </div>
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">Charleston Red Rice</div>
-              <div class="menu-item-desc">Tomato-braised long grain, bell pepper, smoked sausage</div>
-            </div>
-            <div class="menu-item-price">$7/pp</div>
-          </div>
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">Roasted Seasonal Vegetables</div>
-              <div class="menu-item-desc">Local farm produce, herb oil, sea salt</div>
-            </div>
-            <div class="menu-item-price">$8/pp</div>
-          </div>
-        </div>
-        <div class="col-lg-6" id="tab-desserts" style="display:none">
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">Bourbon Peach Cobbler</div>
-              <div class="menu-item-desc">South Carolina peaches, brown sugar biscuit crust, vanilla bean ice cream</div>
-            </div>
-            <div class="menu-item-price">$10/pp</div>
-          </div>
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">Praline Bread Pudding</div>
-              <div class="menu-item-desc">Brioche, caramel sauce, toasted pecans, whipped cream</div>
-            </div>
-            <div class="menu-item-price">$9/pp</div>
-          </div>
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">Dessert Charcuterie Board</div>
-              <div class="menu-item-desc">Seasonal fruit, local chocolates, macarons, mini tarts</div>
-            </div>
-            <div class="menu-item-price">$14/pp</div>
-          </div>
-          <div class="menu-item">
-            <div>
-              <div class="menu-item-name">Key Lime Tarts</div>
-              <div class="menu-item-desc">Individual Florida key lime curd, shortbread shell, torched meringue</div>
-            </div>
-            <div class="menu-item-price">$5/ea</div>
+        <div class="col-lg-6">
+          <div class="img-tile img-tile-tall">
+            <img src="assets/sweetpalmevents7.JPEG" alt="Office lunch catering and party platters Charleston SC — large carryout orders" />
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- GALLERY -->
-  <section class="gallery-section" id="gallery">
-    <div class="container-fluid px-3">
-      <div class="container mb-4">
-        <div class="row fade-up">
-          <div class="col-lg-6">
-            <p class="sec-eyebrow">The Experience</p>
-            <h2 class="sec-title">Seen at Our <em>Events</em></h2>
-          </div>
-        </div>
-      </div>
-      <div class="gallery-grid">
-        <div class="g1"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=900&q=80" alt="Elegant wedding reception table setting" /></div>
-        <div class="g2"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=500&q=80" alt="Charcuterie and grazing board" /></div>
-        <div class="g3"><img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=500&q=80" alt="Fresh seafood Lowcountry boil" /></div>
-        <div class="g4"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500&q=80" alt="Southern peach dessert" /></div>
-        <div class="g5"><img src="https://images.unsplash.com/photo-1504718855392-c0f33b372e72?w=500&q=80" alt="Southern brunch spread" /></div>
-        <div class="g6"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=80" alt="Charleston waterfront event venue" /></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TESTIMONIALS -->
-  <section class="testimonials-section">
+  <!-- HOW IT WORKS -->
+  <section id="how-it-works" class="section">
     <div class="container">
-      <div class="row mb-5">
-        <div class="col-lg-6 fade-up">
-          <p class="sec-eyebrow">What Our Clients Say</p>
-          <h2 class="sec-title" style="color:#fff;">Five Stars<br><em style="color:rgba(255,255,255,.7)">Every Time</em></h2>
-          <div class="divider-leaf">
-            <span></span>
-            <i class="bi bi-flower2"></i>
-            <span></span>
+      <div class="text-center mb-5">
+        <div class="section-label">The Process</div>
+        <h2>How Charleston Catering Pickup Works with Us</h2>
+        <p style="color:var(--text-muted);max-width:500px;margin:.5rem auto 0;font-size:.92rem;">Simple. No contracts, no staffing, no minimums — just call ahead and pick up.</p>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-6 col-lg-3">
+          <div class="d-flex flex-column align-items-center text-center">
+            <div class="step-number">1</div>
+            <h4 style="font-size:1rem;">Browse the Menu</h4>
+            <p style="color:var(--text-muted);font-size:.87rem;line-height:1.6;">Check out the full menu online — breakfast trays, burritos, sandwich and wrap platters, and boxed lunches are all available for group carryout orders.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="d-flex flex-column align-items-center text-center">
+            <div class="step-number">2</div>
+            <h4 style="font-size:1rem;">Order Online or Call</h4>
+            <p style="color:var(--text-muted);font-size:.87rem;line-height:1.6;">For large group orders and party platters, call 843-327-0347 at least a day ahead. Smaller orders go straight through online ordering.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="d-flex flex-column align-items-center text-center">
+            <div class="step-number">3</div>
+            <h4 style="font-size:1rem;">Pick Up at 471 King St</h4>
+            <p style="color:var(--text-muted);font-size:.87rem;line-height:1.6;">Your Charleston catering pickup is packaged and ready at the King Street location. No wait, no surprises — just grab and go.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="d-flex flex-column align-items-center text-center">
+            <div class="step-number">4</div>
+            <h4 style="font-size:1rem;">Feed Your Group</h4>
+            <p style="color:var(--text-muted);font-size:.87rem;line-height:1.6;">Take it to the office, the party, or the event. Everything is ready to serve — no setup required on your end.</p>
           </div>
         </div>
       </div>
-      <div class="row g-4">
-        <div class="col-md-4 fade-up">
-          <div class="review-card">
-            <div class="stars">★★★★★</div>
-            <blockquote>"Holy City Catering absolutely made our wedding. Every single guest told us it was the best food they'd ever had at a reception. The shrimp and grits alone were worth it."</blockquote>
-            <cite>— Ashley M., Wedding at Magnolia Plantation</cite>
+      <div class="text-center mt-5">
+        <a href="https://cash.app/order/$sweetpalmcoffeellc/pickup" target="_blank" rel="noopener" class="btn me-2" style="background:var(--forest);color:#fff;border-radius:50px;padding:.7rem 1.8rem;font-weight:600;font-size:.95rem;text-decoration:none;">View the Full Menu</a>
+        <a href="tel:+18433270347" class="btn" style="background:transparent;border:1.5px solid var(--forest);color:var(--forest);border-radius:50px;padding:.68rem 1.6rem;font-weight:600;font-size:.95rem;text-decoration:none;">Call for Large Orders</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- COFFEE CART -->
+  <section id="coffee-cart" class="coffee-cart-band">
+    <div class="container">
+      <div class="row gy-5 align-items-center">
+        <div class="col-lg-7">
+          <div class="section-label" style="color:var(--sage);">Mobile Espresso Cart</div>
+          <h2 style="font-size:clamp(1.7rem,3.5vw,2.4rem);">Bring the Coffee Shop to Your Event</h2>
+          <p style="max-width:520px;margin-bottom:2rem;">Pair your <strong>catering pickup order</strong> with our mobile espresso cart — or book the cart on its own. We set up at your office, party, or venue and serve lattes, cappuccinos, cold brew, and more on-site across Charleston. Most groups pair it with breakfast trays or boxed lunches from the Sweet Palm Cafe kitchen.</p>
+          <div class="cart-feature">
+            <div class="cart-feature-icon">🏢</div>
+            <div class="cart-feature-text">
+              <strong>Corporate &amp; Office Events</strong>
+              <span>All-hands meetings, client visits, team appreciation days</span>
+            </div>
           </div>
-        </div>
-        <div class="col-md-4 fade-up">
-          <div class="review-card">
-            <div class="stars">★★★★★</div>
-            <blockquote>"Professional from start to finish. They worked within our corporate budget, suggested a beautiful menu, and executed flawlessly. Our team was blown away. We'll be booking again."</blockquote>
-            <cite>— David R., Director of Operations, Downtown Charleston</cite>
+          <div class="cart-feature">
+            <div class="cart-feature-icon">💍</div>
+            <div class="cart-feature-text">
+              <strong>Weddings &amp; Receptions</strong>
+              <span>Cocktail hour coffee, late-night espresso bar service</span>
+            </div>
           </div>
+          <div class="cart-feature">
+            <div class="cart-feature-icon">🎉</div>
+            <div class="cart-feature-text">
+              <strong>Private Parties &amp; Pop-Ups</strong>
+              <span>Bridal showers, birthday parties, brand activations</span>
+            </div>
+          </div>
+          <div class="cart-feature">
+            <div class="cart-feature-icon">🎪</div>
+            <div class="cart-feature-text">
+              <strong>Community &amp; Public Events</strong>
+              <span>Markets, festivals, fundraisers, outdoor gatherings</span>
+            </div>
+          </div>
+          <a href="tel:+18433270347" class="btn mt-3" style="background:var(--sage);color:var(--forest);border-radius:50px;padding:.75rem 2rem;font-weight:700;font-size:.95rem;text-decoration:none;display:inline-block;border:none;">📞 Book the Cart: 843-327-0347</a>
         </div>
-        <div class="col-md-4 fade-up">
-          <div class="review-card">
-            <div class="stars">★★★★★</div>
-            <blockquote>"From the tasting appointment to the last bite of peach cobbler, Holy City made our anniversary party feel like a five-star restaurant experience. Genuinely the best catering in Charleston."</blockquote>
-            <cite>— Jennifer &amp; Tom K., Isle of Palms Private Event</cite>
+        <div class="col-lg-5">
+          <div class="img-tile img-tile-tall">
+            <img src="assets/sweetpalmevents2.JPEG" alt="Mobile espresso coffee cart rental Charleston SC from Sweet Palm Events" style="filter:brightness(.9);" />
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
-  <section class="cta-section">
+  <!-- CTA BAND -->
+  <section class="cta-band">
+    <div class="container">
+      <h2 style="font-size:clamp(1.6rem,3.5vw,2.2rem);">Ready for Charleston Party Platters &amp; Large Takeout Orders?</h2>
+      <p>View the full menu and order online, or call us to place a large group order. Coffee cart bookings are confirmed by phone.</p>
+      <div class="d-flex flex-wrap gap-3 justify-content-center">
+        <a href="https://cash.app/order/$sweetpalmcoffeellc/pickup" target="_blank" rel="noopener" class="btn-cta-band">🛒 View Menu &amp; Order Online</a>
+        <a href="tel:+18433270347" class="btn-cta-band-outline">📞 Call 843-327-0347</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section section-alt">
     <div class="container">
       <div class="row justify-content-center">
-        <div class="col-lg-7 fade-up text-center">
-          <p class="sec-eyebrow">Ready to Get Started?</p>
-          <h2 class="sec-title">Let's Build Your<br><em>Perfect Menu</em></h2>
-          <div class="divider-leaf justify-content-center">
-            <span></span>
-            <i class="bi bi-flower2"></i>
-            <span></span>
+        <div class="col-lg-8">
+          <div class="text-center mb-5">
+            <div class="section-label">Common Questions</div>
+            <h2>FAQ — Large Orders &amp; Catering Pickup</h2>
           </div>
-          <p>Every great event starts with a conversation. Tell us about your occasion, guest count, and vision — and we'll handle the rest.</p>
-          <a href="#contact" class="btn-primary-hcc">Request a Free Quote</a>
+
+          <div class="faq-item">
+            <div class="faq-q">What's the difference between your catering pickup and a full-service caterer? <span class="faq-arrow">▾</span></div>
+            <div class="faq-a">Full-service caterers staff your event, set up, serve, and clean up on-site. We don't do that. We're the group-order side of Sweet Palm Cafe on King Street — you order food from the menu in large quantities, pick it up at 471 King Street, and take it where you need it. Think of it as <strong>catering to go in Charleston</strong> rather than catering delivery. No minimums, no contracts, just good food ready when you need it. (The exception is our mobile coffee cart, which we do bring to your location.)</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">How far in advance do I need to place a large group order? <span class="faq-arrow">▾</span></div>
+            <div class="faq-a">For <strong>large carryout orders in Charleston</strong> — platters, trays, boxed lunches for 10+ people — at least 24 hours notice is ideal. For very large orders (50+), give us a couple of days. Call us at 843-327-0347 to confirm timing and availability. Smaller orders can usually go through online ordering with less lead time.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">Do you do sandwich platters and salad trays for offices? <span class="faq-arrow">▾</span></div>
+            <div class="faq-a">Yes — this is one of our most common orders. <strong>Sandwich platters</strong> and <strong>salad trays</strong> for Charleston offices, boardroom lunches, and corporate meetings are available from our full menu. Call ahead with your headcount and pickup time and we'll have everything ready for you.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">What's a family meal catering order and do you do those? <span class="faq-arrow">▾</span></div>
+            <div class="faq-a">If you're feeding a family gathering, reunion, or celebration at home — yes. We do <strong>family meal catering in Charleston</strong> in the sense that you order enough food for your group as a pickup order. We don't staff or deliver to your house, but you can pick up a full spread from our menu and take it wherever you're celebrating.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">Can I get boxed lunches for a corporate event or training day? <span class="faq-arrow">▾</span></div>
+            <div class="faq-a">Absolutely. <strong>Boxed lunches in Charleston</strong> are a popular option for training days, lunch-and-learns, and all-hands meetings where individual portions work better than shared platters. Call us with your headcount and we'll set it up. Works great as <strong>corporate lunch catering</strong> without the overhead of a full-service contract.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">How does the mobile espresso cart work? <span class="faq-arrow">▾</span></div>
+            <div class="faq-a">We bring a fully equipped espresso setup to your location — office, venue, outdoor event, wherever. We set up, serve your guests lattes, cappuccinos, cold brew, and specialty drinks, then pack up. Send an inquiry through the form below or call 843-327-0347. Every cart booking is confirmed by phone. Great alongside a <strong>party platter or catering pickup order</strong>, or booked on its own.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">Is there a minimum order size for party platters or group food? <span class="faq-arrow">▾</span></div>
+            <div class="faq-a">No formal minimum — but calling ahead for orders of 10+ people helps us make sure everything is prepped correctly and ready on time. Smaller orders can go right through online ordering. For <strong>party food pickup in Charleston</strong> with no minimums and no catering contracts, we're one of the more flexible options on King Street.</div>
+          </div>
+
         </div>
       </div>
     </div>
   </section>
 
   <!-- CONTACT -->
-  <section class="contact-section" id="contact">
+  <section id="contact" class="section">
     <div class="container">
-      <div class="row g-5">
-
-        <!-- Left: contact info -->
-        <div class="col-lg-5 fade-up">
-          <p class="sec-eyebrow">Get in Touch</p>
-          <h2 class="sec-title">Let's Talk <em>Food</em></h2>
-          <div class="divider-leaf" style="margin-top:1.4rem;">
-            <span style="background:rgba(255,255,255,.3)"></span>
-            <i class="bi bi-flower2" style="color:rgba(255,255,255,.3)"></i>
-            <span style="background:rgba(255,255,255,.3)"></span>
-          </div>
-          <div class="contact-detail">
-            <div class="icon"><i class="bi bi-telephone"></i></div>
-            <div>
-              <strong>(843) 555-0192</strong>
-              <p>Mon – Sat, 9am – 6pm</p>
+      <div class="row gy-5 align-items-start">
+        <div class="col-lg-6">
+          <div class="section-label">Get in Touch</div>
+          <h2>Place a Large Order or Book the Coffee Cart</h2>
+          <p style="color:var(--text-muted);margin-bottom:1.5rem;">
+            Use this form for group order inquiries and cart bookings. For same-day or next-day <strong>catering pickup in Charleston</strong>, call us directly at <a href="tel:+18433270347" style="color:var(--forest);font-weight:600;">843-327-0347</a> — it's the fastest way to confirm availability.
+          </p>
+          <form action="https://formsubmit.co/info@sweetpalmcoffee.com" method="post" style="background:#fff;border:1px solid var(--card-border);border-radius:1.2rem;padding:2rem;">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Name</label>
+                <input class="form-control" name="name" placeholder="Your name" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Phone</label>
+                <input class="form-control" name="phone" placeholder="(843) 000-0000">
+              </div>
+              <div class="col-12">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" name="email" placeholder="you@email.com" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">What Do You Need?</label>
+                <select class="form-select" name="order_type">
+                  <option value="">Select an option</option>
+                  <option>Party Platters / Food Trays</option>
+                  <option>Sandwich Platters</option>
+                  <option>Salad Trays</option>
+                  <option>Boxed Lunches</option>
+                  <option>Office / Corporate Lunch Order</option>
+                  <option>Mobile Coffee Cart Booking</option>
+                  <option>Food + Coffee Cart</option>
+                  <option>General Question</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Pickup / Event Date</label>
+                <input type="date" class="form-control" name="date">
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Group Size</label>
+                <select class="form-select" name="group_size">
+                  <option value="">How many people?</option>
+                  <option>Under 10</option>
+                  <option>10–25</option>
+                  <option>25–50</option>
+                  <option>50–100</option>
+                  <option>100+</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Your Location / City</label>
+                <input class="form-control" name="location" placeholder="e.g. Charleston, Mt. Pleasant">
+              </div>
+              <div class="col-12">
+                <label class="form-label">Tell us what you need</label>
+                <textarea class="form-control" name="message" rows="4" placeholder="Food items, platters, boxed lunches, coffee, pickup time, cart details..."></textarea>
+              </div>
+              <div class="col-12">
+                <button class="btn-form-submit" type="submit">Send My Order Inquiry</button>
+              </div>
+              <div class="col-12" style="font-size:.8rem;color:var(--text-muted);text-align:center;">
+                Faster response? Call or text: <a href="tel:+18433270347" style="color:var(--forest);font-weight:600;">843-327-0347</a>
+              </div>
             </div>
-          </div>
-          <div class="contact-detail">
-            <div class="icon"><i class="bi bi-envelope"></i></div>
-            <div>
-              <strong>hello@holycitycatering.com</strong>
-              <p>We reply within 24 hours</p>
-            </div>
-          </div>
-          <div class="contact-detail">
-            <div class="icon"><i class="bi bi-geo-alt"></i></div>
-            <div>
-              <strong>Charleston, South Carolina</strong>
-              <p>Serving the entire Lowcountry —<br>Charleston, Mount Pleasant, Summerville,<br>Folly Beach, Isle of Palms &amp; beyond</p>
-            </div>
-          </div>
-          <div class="contact-detail mt-4" style="border-top:1px solid rgba(255,255,255,.08);padding-top:1.4rem;">
-            <div class="icon"><i class="bi bi-clock"></i></div>
-            <div>
-              <strong>Response Time</strong>
-              <p>We respond to all inquiries within<br>one business day. For urgent requests<br>please call us directly.</p>
-            </div>
-          </div>
+          </form>
         </div>
 
-        <!-- Right: FormSubmit form -->
-        <div class="col-lg-7 fade-up">
-
-          <!-- Form wrapper — hidden on success -->
-          <div id="hcc-form-wrap">
-            <form id="hcc-form" action="https://formsubmit.co/info@sweetpalmcafe.com" method="POST" novalidate>
-
-              <!-- FormSubmit config -->
-              <input type="hidden" name="_subject" value="New Catering Inquiry — Holy City Catering" />
-              <input type="hidden" name="_captcha" value="false" />
-              <input type="hidden" name="_template" value="table" />
-              <!-- Honeypot anti-spam -->
-              <input type="text" name="_honey" style="display:none;" tabindex="-1" autocomplete="off" />
-
-              <div class="row g-3">
-                <div class="col-md-6">
-                  <label class="form-label-hcc" for="f-name">Full Name <span class="req">*</span></label>
-                  <input class="form-control-hcc" type="text" name="name" id="f-name" placeholder="Jane Smith" required />
-                  <div class="field-error" id="err-name"></div>
-                </div>
-                <div class="col-md-6">
-                  <label class="form-label-hcc" for="f-email">Email Address <span class="req">*</span></label>
-                  <input class="form-control-hcc" type="email" name="email" id="f-email" placeholder="jane@example.com" required />
-                  <div class="field-error" id="err-email"></div>
-                </div>
-                <div class="col-md-6">
-                  <label class="form-label-hcc" for="f-phone">Phone Number</label>
-                  <input class="form-control-hcc" type="tel" name="phone" id="f-phone" placeholder="(843) 555-0000" />
-                </div>
-                <div class="col-md-6">
-                  <label class="form-label-hcc" for="f-event_date">Event Date</label>
-                  <input class="form-control-hcc" type="date" name="event_date" id="f-event_date" />
-                </div>
-                <div class="col-md-6">
-                  <label class="form-label-hcc" for="f-guest_count">Estimated Guest Count</label>
-                  <input class="form-control-hcc" type="number" name="guest_count" id="f-guest_count" placeholder="e.g. 75" min="1" />
-                </div>
-                <div class="col-md-6">
-                  <label class="form-label-hcc" for="f-event_type">Event Type <span class="req">*</span></label>
-                  <select class="form-control-hcc form-select-hcc" name="event_type" id="f-event_type" required>
-                    <option value="" disabled selected>Select event type…</option>
-                    <option value="Wedding / Reception">Wedding / Reception</option>
-                    <option value="Corporate Event">Corporate Event</option>
-                    <option value="Private Party">Private Party</option>
-                    <option value="Lowcountry Boil">Lowcountry Boil</option>
-                    <option value="Brunch / Breakfast">Brunch / Breakfast</option>
-                    <option value="Drop-Off Catering">Drop-Off Catering</option>
-                    <option value="Other">Other</option>
-                  </select>
-                  <div class="field-error" id="err-event_type"></div>
-                </div>
-                <div class="col-12">
-                  <label class="form-label-hcc" for="f-message">Tell Us About Your Event <span class="req">*</span></label>
-                  <textarea class="form-control-hcc" name="message" id="f-message" rows="5" placeholder="Venue, theme, dietary needs, dream menu ideas, anything else we should know…" required></textarea>
-                  <div class="field-error" id="err-message"></div>
-                </div>
-                <div class="col-12">
-                  <button type="submit" class="btn-primary-hcc w-100" id="hcc-submit-btn" style="border:none;cursor:pointer;position:relative;overflow:hidden;">
-                    <span id="btn-label">Send My Inquiry</span>
-                    <span id="btn-spinner" style="display:none;">
-                      <span class="spinner-border spinner-border-sm me-2" role="status"></span> Sending…
-                    </span>
-                  </button>
-                </div>
-                <div class="col-12">
-                  <div id="hcc-form-error" style="display:none;background:rgba(184,92,58,.15);border:1px solid var(--rust);color:#f4a68a;padding:.9rem 1.1rem;font-size:.85rem;margin-top:.4rem;">
-                    <i class="bi bi-exclamation-triangle me-2"></i>
-                    <span id="hcc-error-msg">Something went wrong. Please try again or call us directly.</span>
-                  </div>
-                </div>
-              </div><!-- /row -->
-            </form>
-          </div><!-- /form-wrap -->
-
-          <!-- Success state — shown after submission -->
-          <div id="hcc-success" style="display:none;text-align:center;padding:3rem 2rem;">
-            <div style="width:64px;height:64px;background:rgba(122,140,110,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1.4rem;">
-              <i class="bi bi-check-lg" style="color:var(--sage);font-size:2rem;"></i>
+        <div class="col-lg-6">
+          <div class="contact-info-card mb-4">
+            <h3>Order &amp; Pickup Info</h3>
+            <div class="info-row">
+              <div class="info-icon">🛒</div>
+              <div>
+                <div class="info-label">Order Online</div>
+                <div class="info-value"><a href="https://cash.app/order/$sweetpalmcoffeellc/pickup" target="_blank" rel="noopener">View Menu &amp; Order Online →</a></div>
+              </div>
             </div>
-            <h3 style="font-family:var(--font-display);font-size:2rem;font-weight:400;color:#fff;margin-bottom:.6rem;">We Got It — Thank You!</h3>
-            <p style="color:rgba(255,255,255,.55);font-size:.95rem;max-width:360px;margin:0 auto 1.8rem;">
-              Your inquiry has been sent. A member of our team will be in touch within one business day to start planning your event.
-            </p>
-            <a href="#" onclick="resetForm(); return false;" style="font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--sage);text-decoration:none;border-bottom:1px solid rgba(122,140,110,.4);padding-bottom:2px;">
-              Submit another inquiry
-            </a>
+            <div class="info-row">
+              <div class="info-icon">📞</div>
+              <div>
+                <div class="info-label">Call for Large Orders &amp; Cart Bookings</div>
+                <div class="info-value"><a href="tel:+18433270347">843-327-0347</a></div>
+              </div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon">✉</div>
+              <div>
+                <div class="info-label">Email</div>
+                <div class="info-value"><a href="mailto:info@sweetpalmcoffee.com">info@sweetpalmcoffee.com</a></div>
+              </div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon">📍</div>
+              <div>
+                <div class="info-label">Pickup Location</div>
+                <div class="info-value">471 King Street, Charleston, SC 29403</div>
+              </div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon">☕</div>
+              <div>
+                <div class="info-label">Mobile Cart Service Area</div>
+                <div class="info-value" style="font-size:.88rem;">Charleston, Mount Pleasant, West Ashley, James Island, Daniel Island &amp; surrounding Lowcountry</div>
+              </div>
+            </div>
           </div>
 
-        </div><!-- /col -->
+          <div style="background:var(--section-alt);border:1px solid var(--card-border);border-radius:1rem;padding:1.5rem;">
+            <div class="fw-semibold mb-1" style="color:var(--forest);">Part of Sweet Palm Cafe</div>
+            <p style="font-size:.88rem;color:var(--text-muted);margin-bottom:.5rem;">
+              Sweet Palm Events is the group orders &amp; catering pickup side of <strong style="color:var(--text-body);">Sweet Palm Cafe</strong>, the all-day breakfast and food café at 471 King Street. Same kitchen, same menu — just in larger quantities for your group.
+            </p>
+            <a href="https://sweetpalmcafe.com/" target="_blank" rel="noopener" style="font-size:.85rem;color:var(--forest);font-weight:600;text-decoration:none;">Visit sweetpalmcafe.com →</a>
+            <span style="color:var(--text-muted);margin:0 .5rem;">•</span>
+            <a href="https://cash.app/order/$sweetpalmcoffeellc/pickup" target="_blank" rel="noopener" style="font-size:.85rem;color:var(--forest);font-weight:600;text-decoration:none;">Order Online →</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -1104,167 +722,80 @@
   <!-- FOOTER -->
   <footer>
     <div class="container">
-      <div class="row g-4">
+      <div class="row g-4 mb-4">
         <div class="col-lg-4">
-          <div class="footer-brand mb-3">Holy City <span>Catering</span></div>
-          <p>Lowcountry catering rooted in seasonal ingredients, Southern tradition, and genuine hospitality. Serving the Charleston, SC area since 2009.</p>
-          <div class="d-flex gap-3 mt-3">
-            <a href="#" title="Instagram"><i class="bi bi-instagram" style="color:rgba(255,255,255,.4);font-size:1.1rem;"></i></a>
-            <a href="#" title="Facebook"><i class="bi bi-facebook" style="color:rgba(255,255,255,.4);font-size:1.1rem;"></i></a>
-            <a href="#" title="Pinterest"><i class="bi bi-pinterest" style="color:rgba(255,255,255,.4);font-size:1.1rem;"></i></a>
+          <div class="footer-brand">Sweet Palm Events</div>
+          <p style="font-size:.85rem;line-height:1.7;color:rgba(255,255,255,.55);margin-bottom:1rem;">
+            Charleston breakfast trays, breakfast burritos, party platters, sandwich and wrap trays, salad trays, boxed lunches, and large carryout orders from the <a href="https://sweetpalmcafe.com/" target="_blank" rel="noopener">Sweet Palm Cafe</a> all-day breakfast kitchen at 471 King Street. Mobile espresso cart available for offices and events across the Lowcountry.
+          </p>
+          <div style="font-size:.84rem;">
+            <a href="tel:+18433270347" style="display:block;margin-bottom:.3rem;">📞 843-327-0347</a>
+            <a href="mailto:info@sweetpalmcoffee.com" style="display:block;margin-bottom:.3rem;">✉ info@sweetpalmcoffee.com</a>
+            <span style="color:rgba(255,255,255,.45);">📍 471 King Street, Charleston, SC 29403</span>
           </div>
         </div>
-        <div class="col-6 col-lg-2">
-          <p class="footer-heading">Company</p>
-          <a href="#about" class="d-block">About Us</a>
-          <a href="#services" class="d-block">Services</a>
-          <a href="#menu" class="d-block">Sample Menus</a>
-          <a href="#gallery" class="d-block">Gallery</a>
-          <a href="#contact" class="d-block">Contact</a>
+        <div class="col-sm-6 col-lg-4">
+          <h5>What We Offer</h5>
+          <ul style="list-style:none;padding:0;margin:0;">
+            <li style="margin-bottom:.4rem;"><a href="#platters">Charleston Party Platters</a></li>
+            <li style="margin-bottom:.4rem;"><a href="#platters">Breakfast Trays</a></li>
+            <li style="margin-bottom:.4rem;"><a href="#platters">Chicken Caesar Wrap Platters</a></li>
+            <li style="margin-bottom:.4rem;"><a href="#platters">Sandwich Platters</a></li>
+            <li style="margin-bottom:.4rem;"><a href="#platters">Salad Trays</a></li>
+            <li style="margin-bottom:.4rem;"><a href="#platters">Boxed Lunches</a></li>
+            <li style="margin-bottom:.4rem;"><a href="#platters">Office &amp; Corporate Lunch Catering</a></li>
+            <li style="margin-bottom:.4rem;"><a href="#coffee-cart">Mobile Espresso Cart</a></li>
+            <li style="margin-bottom:.4rem;"><a href="https://cash.app/order/$sweetpalmcoffeellc/pickup" target="_blank" rel="noopener">Order Online</a></li>
+          </ul>
         </div>
-        <div class="col-6 col-lg-3">
-          <p class="footer-heading">Services</p>
-          <a href="#services" class="d-block">Wedding Catering</a>
-          <a href="#services" class="d-block">Corporate Events</a>
-          <a href="#services" class="d-block">Private Parties</a>
-          <a href="#services" class="d-block">Lowcountry Boils</a>
-          <a href="#services" class="d-block">Drop-Off Catering</a>
-        </div>
-        <div class="col-lg-3">
-          <p class="footer-heading">Contact</p>
-          <a href="mailto:hello@holycitycatering.com" class="d-block">hello@holycitycatering.com</a>
-          <p style="margin-top:.6rem;font-size:.8rem;color:rgba(255,255,255,.25);line-height:1.6;">We respond to all inquiries<br>within one business day.</p>
+        <div class="col-sm-6 col-lg-4">
+          <h5>Serving Charleston &amp; the Lowcountry</h5>
+          <div class="d-flex flex-wrap gap-1 mb-3">
+            <span class="city-tag">Downtown Charleston</span>
+            <span class="city-tag">James Island</span>
+            <span class="city-tag">West Ashley</span>
+            <span class="city-tag">Mount Pleasant</span>
+            <span class="city-tag">Daniel Island</span>
+            <span class="city-tag">North Charleston</span>
+            <span class="city-tag">Isle of Palms</span>
+            <span class="city-tag">Folly Beach</span>
+            <span class="city-tag">Johns Island</span>
+            <span class="city-tag">Summerville</span>
+          </div>
+          <h5 style="margin-top:1rem;">Quick Links</h5>
+          <div class="d-flex gap-3 flex-wrap">
+            <a href="#platters">Platters</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#coffee-cart">Coffee Cart</a>
+            <a href="#faq">FAQ</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+          </div>
         </div>
       </div>
-
-      <div class="footer-divider"></div>
-
-      <div class="row align-items-center">
-        <div class="col-md-6">
-          <p class="footer-bottom">&copy; 2026 Holy City Catering, LLC. All rights reserved. Charleston, SC.</p>
-        </div>
-        <div class="col-md-6 text-md-end mt-2 mt-md-0">
-          <p class="footer-bottom">
-            Full-service event planning available through our partner &mdash;
-            <a href="https://sweetpalmevents.com" class="partner-link" target="_blank" rel="noopener">Sweet Palm Events</a>
-          </p>
+      <hr class="footer-divider" />
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2" style="font-size:.8rem;color:rgba(255,255,255,.4);">
+        <div>© <span id="year"></span> Sweet Palm Events — Party Platters &amp; Catering Pickup, Charleston SC</div>
+        <div>
+          <a href="tel:+18433270347" style="margin-right:.8rem;">Call</a>
+          <a href="mailto:info@sweetpalmcoffee.com" style="margin-right:.8rem;">Email</a>
+          <a href="#">Back to Top ↑</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
   <script>
-    // ── Menu tabs ──────────────────────────────────────────────
-    function showTab(tab, btn) {
-      ['apps','entrees','sides','desserts'].forEach(t => {
-        const el = document.getElementById('tab-' + t);
-        if (el) el.style.display = 'none';
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.querySelectorAll('.faq-q').forEach(q => {
+      q.addEventListener('click', () => {
+        const item = q.closest('.faq-item');
+        const wasOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+        if (!wasOpen) item.classList.add('open');
       });
-      document.querySelectorAll('.menu-tab').forEach(btn => btn.classList.remove('active'));
-      const target = document.getElementById('tab-' + tab);
-      if (target) target.style.display = 'block';
-      if (btn) btn.classList.add('active');
-    }
-
-    // ── Scroll fade-up ────────────────────────────────────────
-    const fadeEls = document.querySelectorAll('.fade-up');
-    const obs = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-    }, { threshold: 0.12 });
-    fadeEls.forEach(el => obs.observe(el));
-
-    // ── FormSubmit contact form ──────────────────────────────
-    const form       = document.getElementById('hcc-form');
-    const formWrap   = document.getElementById('hcc-form-wrap');
-    const successBox = document.getElementById('hcc-success');
-    const submitBtn  = document.getElementById('hcc-submit-btn');
-    const btnLabel   = document.getElementById('btn-label');
-    const btnSpinner = document.getElementById('btn-spinner');
-    const formError  = document.getElementById('hcc-form-error');
-    const errorMsg   = document.getElementById('hcc-error-msg');
-
-    const requiredFields = ['name', 'email', 'event_type', 'message'];
-
-    function validateField(name, value) {
-      const errEl = document.getElementById('err-' + name);
-      if (!errEl) return true;
-      let msg = '';
-      if (!value.trim()) {
-        msg = name === 'name'       ? 'Please enter your name.'
-            : name === 'email'      ? 'Please enter your email.'
-            : name === 'event_type' ? 'Please select an event type.'
-            : 'Please tell us about your event.';
-      } else if (name === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
-        msg = 'Please enter a valid email address.';
-      }
-      errEl.textContent = msg;
-      const input = form.querySelector(`[name="${name}"]`);
-      if (input) input.classList.toggle('is-invalid', !!msg);
-      return !msg;
-    }
-
-    function validateAll() {
-      return requiredFields.map(f => {
-        const el = form.querySelector(`[name="${f}"]`);
-        return el ? validateField(f, el.value) : true;
-      }).every(Boolean);
-    }
-
-    // Inline validation on blur
-    requiredFields.forEach(name => {
-      const el = form.querySelector(`[name="${name}"]`);
-      if (el) el.addEventListener('blur', () => validateField(name, el.value));
     });
-
-    form.addEventListener('submit', async function(e) {
-      e.preventDefault();
-      formError.style.display = 'none';
-
-      if (!validateAll()) return;
-
-      // Show spinner
-      btnLabel.style.display   = 'none';
-      btnSpinner.style.display = 'inline';
-      submitBtn.disabled = true;
-
-      try {
-        const res = await fetch('https://formsubmit.co/ajax/info@sweetpalmcafe.com', {
-          method: 'POST',
-          headers: { 'Accept': 'application/json' },
-          body: new FormData(form)
-        });
-
-        if (res.ok) {
-          formWrap.style.display   = 'none';
-          successBox.style.display = 'block';
-        } else {
-          throw new Error('Submission failed. Please try again.');
-        }
-      } catch (err) {
-        errorMsg.textContent = err.message || 'Something went wrong. Please call us directly.';
-        formError.style.display  = 'block';
-        btnLabel.style.display   = 'inline';
-        btnSpinner.style.display = 'none';
-        submitBtn.disabled = false;
-      }
-    });
-
-    function resetForm() {
-      form.reset();
-      requiredFields.forEach(name => {
-        const errEl = document.getElementById('err-' + name);
-        if (errEl) errEl.textContent = '';
-        const el = form.querySelector(`[name="${name}"]`);
-        if (el) el.classList.remove('is-invalid');
-      });
-      formError.style.display  = 'none';
-      btnLabel.style.display   = 'inline';
-      btnSpinner.style.display = 'none';
-      submitBtn.disabled = false;
-      formWrap.style.display   = 'block';
-      successBox.style.display = 'none';
-    }
   </script>
 </body>
 </html>
