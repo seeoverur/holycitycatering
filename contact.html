@@ -314,42 +314,41 @@
 
           <!-- Form wrap -->
           <div id="form-wrap">
-            <form id="hcc-form" action="https://formsubmit.co/info@sweetpalmcoffee.com" method="POST" novalidate>
+            <form id="hcc-form" action="https://formsubmit.co/info@sweetpalmcafe.com" method="POST" novalidate>
 
               <!-- FormSubmit config -->
               <input type="hidden" name="_subject" value="New Catering Inquiry — Holy City Catering" />
               <input type="hidden" name="_captcha" value="false" />
               <input type="hidden" name="_template" value="table" />
-              <input type="hidden" name="_next" value="" />
               <!-- Honeypot -->
               <input type="text" name="_honey" style="display:none;" tabindex="-1" autocomplete="off" />
 
               <div class="row g-3">
                 <div class="col-sm-6">
-                  <label class="form-label-hcc">Full Name <span class="req">*</span></label>
-                  <input class="form-control-hcc" type="text" name="name" placeholder="Jane Smith" required />
+                  <label class="form-label-hcc" for="f-name">Full Name <span class="req">*</span></label>
+                  <input class="form-control-hcc" type="text" name="name" id="f-name" placeholder="Jane Smith" required />
                   <div class="field-error" id="err-name"></div>
                 </div>
                 <div class="col-sm-6">
-                  <label class="form-label-hcc">Email Address <span class="req">*</span></label>
-                  <input class="form-control-hcc" type="email" name="email" placeholder="jane@example.com" required />
+                  <label class="form-label-hcc" for="f-email">Email Address <span class="req">*</span></label>
+                  <input class="form-control-hcc" type="email" name="email" id="f-email" placeholder="jane@example.com" required />
                   <div class="field-error" id="err-email"></div>
                 </div>
                 <div class="col-sm-6">
-                  <label class="form-label-hcc">Phone Number</label>
-                  <input class="form-control-hcc" type="tel" name="phone" placeholder="(843) 555-0000" />
+                  <label class="form-label-hcc" for="f-phone">Phone Number</label>
+                  <input class="form-control-hcc" type="tel" name="phone" id="f-phone" placeholder="(843) 555-0000" />
                 </div>
                 <div class="col-sm-6">
-                  <label class="form-label-hcc">Event Date</label>
-                  <input class="form-control-hcc" type="date" name="event_date" />
+                  <label class="form-label-hcc" for="f-event_date">Event Date</label>
+                  <input class="form-control-hcc" type="date" name="event_date" id="f-event_date" />
                 </div>
                 <div class="col-sm-6">
-                  <label class="form-label-hcc">Estimated Guest Count</label>
-                  <input class="form-control-hcc" type="number" name="guest_count" placeholder="e.g. 75" min="1" />
+                  <label class="form-label-hcc" for="f-guest_count">Estimated Guest Count</label>
+                  <input class="form-control-hcc" type="number" name="guest_count" id="f-guest_count" placeholder="e.g. 75" min="1" />
                 </div>
                 <div class="col-sm-6">
-                  <label class="form-label-hcc">Event Type <span class="req">*</span></label>
-                  <select class="form-control-hcc form-select-hcc" name="event_type" required>
+                  <label class="form-label-hcc" for="f-event_type">Event Type <span class="req">*</span></label>
+                  <select class="form-control-hcc form-select-hcc" name="event_type" id="f-event_type" required>
                     <option value="" disabled selected>Select event type…</option>
                     <option value="Wedding / Reception">Wedding / Reception</option>
                     <option value="Corporate Event">Corporate Event</option>
@@ -362,8 +361,8 @@
                   <div class="field-error" id="err-event_type"></div>
                 </div>
                 <div class="col-12">
-                  <label class="form-label-hcc">Tell Us About Your Event <span class="req">*</span></label>
-                  <textarea class="form-control-hcc" name="message" rows="5" placeholder="Venue, theme, dietary needs, dream menu ideas…" required></textarea>
+                  <label class="form-label-hcc" for="f-message">Tell Us About Your Event <span class="req">*</span></label>
+                  <textarea class="form-control-hcc" name="message" id="f-message" rows="5" placeholder="Venue, theme, dietary needs, dream menu ideas…" required></textarea>
                   <div class="field-error" id="err-message"></div>
                 </div>
                 <div class="col-12">
@@ -435,7 +434,7 @@
       <div class="footer-divider"></div>
       <div class="row align-items-center">
         <div class="col-md-6">
-          <p class="footer-bottom">&copy; 2025 Holy City Catering, LLC. All rights reserved. Charleston, SC.</p>
+          <p class="footer-bottom">&copy; 2026 Holy City Catering, LLC. All rights reserved. Charleston, SC.</p>
         </div>
         <div class="col-md-6 text-md-end mt-2 mt-md-0">
           <p class="footer-bottom">
@@ -492,7 +491,7 @@
       submitBtn.disabled = true;
 
       try {
-        const res = await fetch('https://formsubmit.co/info@sweetpalmcoffee.com', {
+        const res = await fetch('https://formsubmit.co/ajax/info@sweetpalmcafe.com', {
           method: 'POST',
           headers: { 'Accept': 'application/json' },
           body: new FormData(form)
